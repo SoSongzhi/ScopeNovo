@@ -1,0 +1,26 @@
+# ScopeNovo dependencies
+# =======================
+
+# Core
+torch>=1.9.0
+numpy>=1.19.0
+pandas>=1.2.0
+scikit-learn>=0.24.0
+pyteomics>=4.5.0
+tqdm>=4.60.0
+pyyaml>=5.4.0
+
+# Prosit (Koina) 理论谱回退预测需要联网请求
+requests>=2.25.0
+urllib3>=1.26.0
+
+# 谱图预处理（可选；缺失时自动回退到简化预处理）
+spectrum_utils>=0.3.5
+
+# PrimeNovo 非自回归模型的上游依赖
+# （本仓库已内置 PrimeNovo/ 模型代码，但其运行依赖 depthcharge）
+depthcharge-ms
+
+# 另需准备（不通过 pip 安装）:
+#   1. PrimeNovo 模型权重 model_massive.ckpt
+#   2. 由 `python -m scopenovo.build_index` 生成的谱库索引 .pkl

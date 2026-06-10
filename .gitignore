@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*~
+.ipynb_checkpoints
+
+# Model weights (too large for git)
+*.ckpt
+*.pth
+*.pt
+*.h5
+
+# Spectral library indices / pickles
+*.pkl
+*.pickle
+
+# Large mass-spec data (testdata/*.mgf 作为样例随仓库提供，故不忽略 *.mgf)
+*.mzML
+*.mzXML
+*.raw
+*.d/
+
+# ScopeNovo run outputs
+results_*/
+
+# Logs / OS / tmp
+*.log
+.DS_Store
+Thumbs.db
+*.tmp
